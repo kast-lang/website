@@ -25,6 +25,18 @@
         </a>
     </li>
     {% endfor %}
+    {% for sub_path in section.subsections %}
+    {% set sub = get_section(path=sub_path) %}
+    <li>
+        <a class="nav-item" href="{{ sub.permalink | safe }}">
+            {% if sub.date %}
+            {{ sub.date }} - {{ sub.title }}
+            {% else %}
+            {{ sub.title }}
+            {% endif %}
+        </a>
+    </li>
+    {% endfor %}
 </ul>
 
 {% endblock content %}

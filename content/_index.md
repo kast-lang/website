@@ -17,7 +17,7 @@ Languages core principles are:
 - Expressive
 - Reliable
 
-Prioritizing being easy to use *once you learn the language*, not while learning.
+Prioritizing being easy to use *once you learn the language*, not necessarily while learning.
 
 Prioritizing maintainability rather than prototyping speed.
 

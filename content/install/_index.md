@@ -4,7 +4,7 @@ title = "Install Kast"
 
 # Install Kast
 
-**NOTE** This is very alpha
+**NOTE** This is very alpha. Very likely everything here is broken currently
 
 ## Online Playground
 
