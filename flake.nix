@@ -19,7 +19,10 @@
               systemd-run --user --scope -p MemoryMax=10G \
                 ${kast}/bin/kast "$@"
             '')
+            libbacktrace
           ];
+          KAST_PATH = "${kast}";
+          CFLAGS = ''-g -lbacktrace'';
         };
       };
       formatter.${system} = pkgs.nixpkgs-fmt;

@@ -16,6 +16,24 @@
         "type": "github"
       }
     },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1790898470,
+        "narHash": "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -58,14 +76,15 @@
         "nix-filter": "nix-filter",
         "nixpkgs": "nixpkgs",
         "opam-nix": "opam-nix",
-        "opam-repository": "opam-repository"
+        "opam-repository": "opam-repository",
+        "tcc-overlay": "tcc-overlay"
       },
       "locked": {
-        "lastModified": 1769373831,
-        "narHash": "sha256-SFbZZAVEVou0ZRfwJImxtmx3kPzkvV/VL2veHDDFpNo=",
+        "lastModified": 1797192628,
+        "narHash": "sha256-1r92QW5Vhbr5mJvcUKj8Rm1XD2G13AxOI6ofnlmHnLk=",
         "owner": "kast-lang",
         "repo": "kast",
-        "rev": "b9b82dff3f280b0a951b7fd06785e37a39254bb5",
+        "rev": "c9419036c8ea1852c9ea09eb1386d790313493cb",
         "type": "github"
       },
       "original": {
@@ -107,17 +126,32 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1767995494,
-        "narHash": "sha256-2EwKigq/8Yfl0D1+BaqsF1qh40DxX+rDdDyw1razX/Q=",
+        "lastModified": 1770015011,
+        "narHash": "sha256-7vUo0qWCl/rip+fzr6lcMlz9I0tN/8m7d5Bla/rS2kk=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "45a1530683263666f42d1de4cdda328109d5a676",
+        "rev": "f08e6b11a5ed43637a8ac444dd44118bc7d273b9",
         "type": "github"
       },
       "original": {
         "owner": "nixos",
         "ref": "nixpkgs-unstable",
         "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1790477367,
+        "narHash": "sha256-oujbxmVKDhci2E4EM3KyAbRUgp5/IsCoiA/LfEF7OOk=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "f7cd230690d9fc982d06129f9189b101fddcfa3b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
         "type": "github"
       }
     },
@@ -154,11 +188,11 @@
         "opam2json": "opam2json"
       },
       "locked": {
-        "lastModified": 1766494091,
-        "narHash": "sha256-3e0qNJWebAJadblHfGWyVBphS6tYVnCG8S2DI5Ke4F8=",
+        "lastModified": 1769900026,
+        "narHash": "sha256-O1cK8GVRNDKvAXU0mZjqpmftRnAeyDgyP7lf/3P/Pdg=",
         "owner": "tweag",
         "repo": "opam-nix",
-        "rev": "56f984e6e1b79f561d30a96ca3a5a9e0a1d185d1",
+        "rev": "1f373ef8c4cc1237a74c681b47bbdbdf7ab185a6",
         "type": "github"
       },
       "original": {
@@ -186,11 +220,11 @@
     "opam-repository": {
       "flake": false,
       "locked": {
-        "lastModified": 1767970349,
-        "narHash": "sha256-t3rc83k8yy6luecpygE4rw5fQac7NUR0wp7B++AKK80=",
+        "lastModified": 1769983960,
+        "narHash": "sha256-S9QG0WuULj+m748k1VP/rWq7YncC1yXbNbwGgbtxFHA=",
         "owner": "ocaml",
         "repo": "opam-repository",
-        "rev": "a6b2f19780b2edfc4e5dba2566235c877dbf5acd",
+        "rev": "8e585b27038b7cc0badd118b2a64ccad8e4c7a5e",
         "type": "github"
       },
       "original": {
@@ -270,6 +304,28 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "tcc-overlay": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": [
+          "kast",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793169262,
+        "narHash": "sha256-voBprqB76dFCkfPL3yJK2kLd+9t/7ZkJIaP8AXo8PmA=",
+        "owner": "vesdev",
+        "repo": "tcc-overlay",
+        "rev": "7d80aa0898c8c78536fb13881b29abd751644d30",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vesdev",
+        "repo": "tcc-overlay",
         "type": "github"
       }
     }
