@@ -9,6 +9,8 @@ This page briefly describes some ideas of the language.
 
 The current work is focused on getting a proof of concept implementation of the described features.
 
+The code on this page is likely not working in the current prototype.
+
 **The language is not usable yet**.
 
 # Powerful
@@ -41,18 +43,18 @@ we can still have familiar `for` loops, `return`s from functions,
 **checked** exceptions from other languages implemented as library features:
 
 ```rs
-const find = [T](
+const find = [T] (
     predicate :: T -> Bool,
-    values :: [T],
+    values :: List[T],
 ) -> T throws[:NotFound] => (
   for value in list do (
     if predicate(value) then
-      return value
+      return value;
   );
   throw :NotFound
 );
 
-let result :: Result[Int32, :NotFound] = try find(x => x % 2 == 0, [1, 2, 3]);
+let result :: Result[Int32, :NotFound] = try find(x => x % 2 == 0, list![1, 2, 3]);
 let value :: Int32 = result catch (:NotFound => -1);
 ```
 
@@ -80,7 +82,7 @@ you can write a function that coverts it into the desired target:
 
 ```rs
 const vertex_shader = (
-  vertex_data :: { .pos :: Vec3},
+  vertex_data :: { .pos :: Vec3 },
 ) -> vertex_shader_output => (
   ...
 );

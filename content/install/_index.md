@@ -6,35 +6,9 @@ title = "Install Kast"
 
 **NOTE** This is very alpha. Very likely everything here is broken currently
 
-## Online Playground
-
-You can try Kast in browser:
-
-<https://play.kast-lang.org>
-
-## Linux
-
-Download <https://builds.kast-lang.org/kast-linux.tar.gz>
-
-```sh
-tar xzf kast-linux.tar.gz
-./bin/kast
-```
-
-## MacOS
-
-Download <https://builds.kast-lang.org/kast-macos.tar.gz>
-
-```sh
-tar xzf kast-macos.tar.gz
-./bin/kast
-```
-
-## Windows
-
-**TODO**
-
 ## Nix Flakes
+
+The most maintained way is to use nix.
 
 Run directly: `nix run github:kast-lang/kast`
 
@@ -64,3 +38,29 @@ An example flake providing a devShell with kast installed (for `nix develop`):
     };
 }
 ```
+
+## Online Playground
+
+**NOTE** BROKEN
+
+You can try Kast in browser:
+
+<https://play.kast-lang.org>
+
+## Linux
+
+Download <https://builds.kast-lang.org/kast-linux.tar.gz>
+
+```sh
+tar xzf kast-linux.tar.gz
+./bin/kast
+```
+
+## MacOS
+
+**TODO**
+
+## Windows
+
+**TODO**
+

@@ -185,6 +185,13 @@ Oct 17 2026: Another quick game was made for LudumDare 60 to test no-gc Kast,
 and let another person try out the language
 ![Bonk to the Future](bonk-to-the-future.gif)
 
+# Self-hosted interpreter
+
+Dec 2026: [solved Advent of Code fully](https://github.com/kuviman/aoc2025)
+using self-hosted Kast interpreter.
+
+![AOC 2026](aoc2026.png)
+
 # Here we are
 
 to be continued...
